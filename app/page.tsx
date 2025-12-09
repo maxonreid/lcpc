@@ -1,8 +1,5 @@
-export default function Home() {
+import { redirect } from 'next/navigation'
 
-  return (
-    <>
-      <h1>Home Page</h1>
-    </>
-  )
+export default function RootPage() {
+  redirect('/en')
 }

@@ -1,26 +1,58 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #F7F7F0;
+  --foreground: #1A223D;
+  
+  /* Brand Colors */
+  --deep-teak: #4B2E16;
+  --antique-gold: #C8A45A;
+  --lacquer-red: #7C1E1E;
+  --soft-stone: #F7F7F0;
+  --pale-forest: #E8F0E5;
+  --indigo-night: #1A223D;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  
+  /* English fonts */
+  --font-display: var(--font-playfair);
+  --font-body: var(--font-lato);
+  
+  --color-teak-950: #4B2E16;
+  --color-gold-500: #C8A45A;
+  --color-red-900: #7C1E1E;
+  --color-stone-50: #F7F7F0;
+  --color-forest-50: #E8F0E5;
+  --color-night-900: #1A223D;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-lato);
 }
+
+/* Display font for headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-playfair);
+  font-weight: 700;
+}
+
+/* Lao language overrides */
+html[lang="lo"] body {
+  font-family: var(--font-noto-lao);
+}
+
+html[lang="lo"] h1,
+html[lang="lo"] h2,
+html[lang="lo"] h3,
+html[lang="lo"] h4,
+html[lang="lo"] h5,
+html[lang="lo"] h6 {
+  font-family: var(--font-noto-serif-lao);
+  font-weight: 700;
+}
+

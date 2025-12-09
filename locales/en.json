@@ -1,0 +1,108 @@
+{
+  "meta": {
+    "title": "Preserving Lao Craftsmanship — Lao Crafts",
+    "description": "Hand-carved wood, sculpture, and pottery made using classical Lao techniques. Contact us for commissions and temple decoration."
+  },
+  "nav": {
+    "about": "About",
+    "portfolio": "Portfolio",
+    "services": "Services",
+    "contact": "Contact"
+  },
+  "hero": {
+    "headline": "Crafted with Care, Rooted in Tradition",
+    "subhead": "Our artisans bring centuries-old Lao techniques to life in every sculpture and decorative piece.",
+    "cta_primary": "Make an Order",
+    "cta_secondary": "View Portfolio"
+  },
+  "about": {
+    "title": "Our Heritage",
+    "paragraph1": "We are dedicated to preserving and promoting traditional Lao craftsmanship. Our skilled artisans use time-honored techniques passed down through generations to create exquisite hand-carved wood, sculptures, and pottery.",
+    "paragraph2": "We serve temples, architects, and collectors worldwide, offering bespoke commissions, restoration services, and authentic Lao decorative pieces crafted with heritage materials and meticulous skill."
+  },
+  "featured": {
+    "title": "Featured Work",
+    "items": [
+      {
+        "title": "Temple Door Panel",
+        "description": "Hand-carved teak with traditional motifs"
+      },
+      {
+        "title": "Buddha Statue",
+        "description": "Gilded wood sculpture, 1.2m height"
+      },
+      {
+        "title": "Decorative Pottery",
+        "description": "Classical Lao ceramic vessels"
+      }
+    ]
+  },
+  "process": {
+    "title": "Our Craftsmanship Process",
+    "steps": [
+      {
+        "title": "Design & Consultation",
+        "description": "We work with you to understand your vision and requirements"
+      },
+      {
+        "title": "Hand-Sculpt & Carve",
+        "description": "Master artisans bring the design to life using traditional tools"
+      },
+      {
+        "title": "Finish & Gild",
+        "description": "Detailed finishing, painting, and gold leaf application"
+      },
+      {
+        "title": "Install & Deliver",
+        "description": "Professional installation or secure shipping worldwide"
+      }
+    ],
+    "lead_time": "Typical lead time: 4-12 weeks depending on project scope"
+  },
+  "services": {
+    "title": "Our Services",
+    "list": [
+      {
+        "title": "Temple Decoration & Restoration",
+        "description": "Authentic restoration and creation of temple architectural elements"
+      },
+      {
+        "title": "Custom Architectural Elements",
+        "description": "Doors, panels, columns, and decorative woodwork"
+      },
+      {
+        "title": "Sculptures & Statues",
+        "description": "Religious and decorative sculptures in wood, stone, and bronze"
+      },
+      {
+        "title": "Restoration & Conservation",
+        "description": "Expert conservation of historical and antique pieces"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Portfolio Gallery"
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Ready to start your project? Contact us for a consultation.",
+    "form": {
+      "name": "Your Name",
+      "contact": "Email or Phone",
+      "project_type": "Project Type",
+      "message": "Tell us about your project",
+      "submit": "Send Inquiry"
+    },
+    "response_time": "We reply within 48 hours",
+    "whatsapp": "WhatsApp Us",
+    "call": "Call Us",
+    "visit": "Visit Workshop"
+  },
+  "footer": {
+    "address": "Vientiane, Lao PDR",
+    "hours": "Mon-Sat: 8:00 AM - 5:00 PM",
+    "copyright": "© 2024 Lao Crafts. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+}
